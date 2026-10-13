@@ -1,0 +1,10 @@
+{
+  "name": "esp32-byok-compile-server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Local arduino-cli wrapper used by ESP32 BYOK Studio for compiling sketches.",
+  "scripts": {
+    "start": "node index.mjs"
+  }
+}
